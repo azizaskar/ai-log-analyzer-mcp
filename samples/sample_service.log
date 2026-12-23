@@ -1,0 +1,6 @@
+2026-12-24T10:00:01Z [INFO] [game-client] Session started build=v2.4.1 fps=144.0 frame_time_ms=6.9
+2026-12-24T10:00:04Z [INFO] [telemetry-api] Ingested 500 events latency_ms=18.2
+2026-12-24T10:00:09Z [WARN] [render-pipeline] High shader compilation queue depth frame_time_ms=19.4
+2026-12-24T10:00:12Z [ERROR] [gpu-driver] DXGI_ERROR_DEVICE_HUNG timeout during shader compilation frame_time_ms=48.7
+2026-12-24T10:00:14Z [ERROR] [gpu-driver] DXGI_ERROR_DEVICE_HUNG timeout during shader compilation frame_time_ms=51.2
+2026-12-24T10:00:18Z [CRITICAL] [telemetry-api] SQL_5003 PostgreSQL connection pool exhausted latency_ms=2450.0
